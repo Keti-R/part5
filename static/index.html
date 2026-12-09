@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EnergyCast</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="logo">⚡</span>
+      <div><strong>EnergyCast</strong><small>GRID INTELLIGENCE</small></div>
+    </div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="nav">
+      <a href="#overview">Overview</a>
+      <a href="#analysis">Forecast Analysis</a>
+      <a href="#models">Model Performance</a>
+      <a href="#data">Data Management</a>
+      <a href="#config">Forecast Configuration</a>
+      <a href="#settings">Settings</a>
+    </nav>
+    <div class="side-foot">
+      <div id="serverStatus" class="ok">● Systems operational</div>
+      <div id="userName">Analyst</div>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <div>
+        <div id="crumb" class="crumb"></div>
+        <h1 id="title"></h1>
+        <p id="subtitle"></p>
+      </div>
+      <div id="period" class="pill"></div>
+    </header>
+    <div id="jobBar" class="card jobbar" hidden>
+      <div class="row between"><span id="jobText"></span><span id="jobPct"></span></div>
+      <div class="progress"><div id="jobFill"></div></div>
+    </div>
+    <section id="view"></section>
+    <footer>ENERGYCAST • GRID ANALYTICS</footer>
+  </main>
+  <div id="toast" role="status"></div>
+  <script src="/static/charts.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
